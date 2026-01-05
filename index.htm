@@ -77,95 +77,117 @@
         </div>
     </header>
     <main>
-        <section class="bg-[#f0f0f0]">
-           <div class="container">
-                <div class="slider-container grid grid-cols-1 md:grid-cols-3 gap-6">
-                    <div class="card-slide col-span-2 bg-[#1b63ed] p-10 flex flex-col md:flex-row items-center justify-between text-white">
-                        <div class="text-white p-6">
-                            <p>Nağd kredit</p>
-                            <p class="font-bold">Nağd kreditə 6%-dək endirim!</p>
-                            <p>50 000 AZN-dək nağd krediti filiala gəlmədən, olduğunuz yerdən əldə edin!</p>
-                            <a href="#" class="text-black inline-block bg-white px-6 py-4 rounded-2xl">İndi Sifariş edin</a>
+              <section class="bg-[#f0f0f0] py-6 md:py-10">
+            <div class="container mx-auto px-4">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+                    <div class="md:col-span-2 bg-[#1b63ed] rounded-3xl p-8 md:p-12 flex flex-col md:flex-row items-center justify-between text-white overflow-hidden relative min-h-[400px]">
+                        <div class="z-10 text-center md:text-left md:max-w-md">
+                            <p class="text-lg opacity-90 mb-2">Nağd kredit</p>
+                            <h1 class="text-3xl md:text-4xl font-bold mb-4 leading-tight">Nağd kreditə 6%-dək endirim!</h1>
+                            <p class="text-base opacity-80 mb-8">50 000 AZN-dək nağd krediti filiala gəlmədən, olduğunuz yerdən əldə edin!</p>
+                            <a href="#" class="inline-block bg-white text-[#1b63ed] px-8 py-4 rounded-2xl font-bold hover:bg-gray-100 transition-all shadow-lg">İndi Sifariş edin</a>
                         </div>
+                        <div class="mt-8 md:mt-0 w-full md:w-auto flex justify-center">
+                            <img class="w-64 h-64 md:w-80 md:h-80 object-contain" src="https://cdn.abb-bank.az/komissiyasiz_m_daxil_f69d5973e9.png" alt="kredit">
+                        </div>
+                    </div>
+
+
+                    <div class="bg-white rounded-3xl p-8 flex flex-col justify-between group cursor-pointer hover:shadow-xl transition-all">
                         <div>
-                            <img class="w-80 h-80 object-contain"
-                                src="https://cdn.abb-bank.az/komissiyasiz_m_daxil_f69d5973e9.png" alt="kredit">
+                            <div class="flex justify-between items-start mb-4">
+                                <h3 class="font-bold text-2xl">DigiDeposit</h3>
+                                <i class="fa-solid fa-up-right-from-square text-black"></i>
+                            </div>
+                            <p class="text-gray-500">ABB mobile tətbiqindən əmanət hesabınızı onlayn açın</p>
                         </div>
-                    </div>
-
-                    <div class="card p-2 overflow-hidden w-full max-w-sm">
-                        <h3 class="font-bold text-xl">DigiDeposit</h3>
-                        <a href="#"><i class="fa-solid fa-up-right-from-square float-right"></i></a>
-                        <span>ABB mobile tətbiqindən əmanət hesabınızı onlayn açın</span>
-                        <img class="w-35 h-35 object-cover float-right" src="img/deposit.png" alt="digi deposit">
-                    </div>
-                </div>
-                <div class="abb-slide min-w-[80%] overflow-x-auto mt-2 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                    <div class="card p-2 w-full max-w-sm">
-                        <h3 class="font-bold text-xl">ABB Biz</h3>
-                        <a href="#"><i class="fa-solid fa-up-right-from-square float-right"></i></a>
-                        <span>Kiçik bizneslər üçün xidmətlər. Mobil tətbiqi yükləyin</span>
-                        <img class="w-40 h-40 object-cover float-right" src="img/abb biz.png" alt="abb biz">
-                    </div>
-                    <div class="card p-2 w-full max-w-sm">
-                        <h3 class="font-bold text-xl">Nağd Kredit</h3>
-                        <a href="#"><i class="fa-solid fa-up-right-from-square float-right"></i></a>
-                        <span>Təcili pul ehtiyacınız üçün sərfəli kredit müraciəti edin</span>
-                        <img class="w-40 h-40 object-cover float-right" src="img/nag kredit.png" alt="nagd kredit">
-                    </div>
-                    <div class="card p-2 w-full max-w-sm">
-                        <h3 class="font-bold text-xl">ABB Mobile</h3>
-                        <a href="#"><i class="fa-solid fa-up-right-from-square float-right"></i></a>
-                        <span>Bank əməliyyatlarını sadə və sürətli şəkildə tamamlayın</span>
-                        <img class="w-40 h-40 object-cover float-right" src="img/abb mobile slide.png" alt="abb mobile">
+                        <div class="flex justify-end mt-4">
+                            <img class="w-32 h-32 object-contain" src="img/deposit.png" alt="deposit">
+                        </div>
                     </div>
                 </div>
 
-                <div class="abb-kecid">
-                    <h6 class="text-center text-xl text-[#818282]">Sürətli keçidlər</h6>
-                    <div class="kecid flex flex-wrap flex-row items-center justify-center gap-20">
-                        <div class="card-kecid">
-                            <a href="#">
-                                <img class="w-26 h-30 object-cover"
-                                    src="https://cdn.abb-bank.az/quick_action_de1924bd9a.png" alt="ipoteka">
-                                <h6>İpoteka krediti</h6>
-                            </a>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-6">
+                    <div class="bg-white rounded-3xl p-8 flex flex-col justify-between group hover:shadow-xl transition-all">
+                        <div>
+                            <div class="flex justify-between items-start mb-4">
+                                <h3 class="font-bold text-xl">ABB Biz</h3>
+                                <i class="fa-solid fa-up-right-from-square text-black"></i>
+                            </div>
+                            <p class="text-gray-500 text-sm">Kiçik bizneslər üçün xidmətlər. Mobil tətbiqi yükləyin</p>
                         </div>
-                        <div class="card-kecid">
-                            <a href="#">
-                                <img class="w-30 h-30 object-cover"
-                                    src="https://cdn.abb-bank.az/quick_action_cb64fc51ac.png" alt="ipoteka">
-                                <h6>Debet kartlar</h6>
-                            </a>
+                        <div class="flex justify-end mt-4">
+                            <img class="w-24 h-24 object-contain transition-transform" src="img/abb biz.png" alt="abb biz">
                         </div>
-                        <div class="card-kecid">
-                            <a href="#">
-                                <img class="w-30 h-30 object-cover"
-                                    src="https://cdn.abb-bank.az/quick_action_4d2f54dca3.png" alt="ipoteka">
-                                <h6>Kredit kartları</h6>
-                            </a>
+                    </div>
+                    <div class="bg-white rounded-3xl p-8 flex flex-col justify-between transition-all">
+                        <div>
+                            <div class="flex justify-between items-start mb-4">
+                                <h3 class="font-bold text-xl ">Nağd Kredit</h3>
+                                <i class="fa-solid fa-up-right-from-square text-black"></i>
+                            </div>
+                            <p class="text-gray-500 text-sm">Təcili pul ehtiyacınız üçün sərfəli kredit müraciəti edin</p>
                         </div>
-                        <div class="card-kecid">
-                            <a href="#">
-                                <img class="w-30 h-30 object-cover" src="https://cdn.abb-bank.az/D_app_5_0eca73b01a.png"
-                                    alt="ipoteka">
-                                <h6>Keşbek</h6>
-                            </a>
+                        <div class="flex justify-end mt-4">
+                            <img class="w-24 h-24 object-contain transition-transform" src="img/nag kredit.png" alt="nagd kredit">
                         </div>
-                        <div class="card-kecid">
-                            <a href="#">
-                                <img class="w-30 h-30 object-cover" src="https://cdn.abb-bank.az/63_1_a8fb2ffbb8.png"
-                                    alt="ipoteka">
-                                <h6>Filiallar və ATM-lər</h6>
-                            </a>
+                    </div>
+                    <div class="bg-white rounded-3xl p-8 flex flex-col justify-between transition-all">
+                        <div>
+                            <div class="flex justify-between items-start mb-4">
+                                <h3 class="font-bold text-xl group-hover:text-[#1b63ed]">ABB Mobile</h3>
+                                <i class="fa-solid fa-up-right-from-square text-black"></i>
+                            </div>
+                            <p class="text-gray-500 text-sm">Bank əməliyyatlarını sadə və sürətli şəkildə tamamlayın</p>
                         </div>
-                        <div class="card-kecid">
-                            <a href="#">
-                                <img class="w-30 h-30 object-cover"
-                                    src="https://cdn.abb-bank.az/quick_action_f917461d10.png" alt="ipoteka">
-                                <h6>İnvestisiya</h6>
-                            </a>
+                        <div class="flex justify-end mt-4">
+                            <img class="w-24 h-24 object-contain transition-transform" src="img/abb mobile slide.png" alt="abb mobile">
                         </div>
+                    </div>
+                </div>
+
+
+                <div class="mt-16 text-center">
+                    <h6 class="text-gray-500 font-medium mb-10">Sürətli keçidlər</h6>
+                    <div class="flex flex-wrap justify-center gap-8 md:gap-16">
+                        <a href="#" class="flex flex-col items-center group">
+                            <div class="bg-white p-4 rounded-3xl shadow-sm">
+                                <img class="w-16 h-16 object-contain" src="https://cdn.abb-bank.az/quick_action_de1924bd9a.png" alt="ipoteka">
+                            </div>
+                            <span class="mt-3 font-semibold text-sm ">İpoteka krediti</span>
+                        </a>
+                        <a href="#" class="flex flex-col items-center group">
+                            <div class="bg-white p-4 rounded-3xl shadow-sm ">
+                                <img class="w-16 h-16 object-contain" src="https://cdn.abb-bank.az/quick_action_cb64fc51ac.png" alt="debet">
+                            </div>
+                            <span class="mt-3 font-semibold text-sm ">Debet kartlar</span>
+                        </a>
+                        <a href="#" class="flex flex-col items-center group">
+                            <div class="bg-white p-4 rounded-3xl shadow-sm">
+                                <img class="w-16 h-16 object-contain" src="https://cdn.abb-bank.az/quick_action_4d2f54dca3.png" alt="kredit">
+                            </div>
+                            <span class="mt-3 font-semibold text-sm">Kredit kartları</span>
+                        </a>
+                        <a href="#" class="flex flex-col items-center group">
+                            <div class="bg-white p-4 rounded-3xl shadow-sm">
+                                <img class="w-16 h-16 object-contain" src="https://cdn.abb-bank.az/D_app_5_0eca73b01a.png" alt="kesbek">
+                            </div>
+                            <span class="mt-3 font-semibold text-sm">Keşbek</span>
+                        </a>
+                        <a href="#" class="flex flex-col items-center group">
+                            <div class="bg-white p-4 rounded-3xl shadow-sm">
+                                <img class="w-16 h-16 object-contain" src="https://cdn.abb-bank.az/63_1_a8fb2ffbb8.png" alt="filial">
+                            </div>
+                            <span class="mt-3 font-semibold text-sm">Filiallar və ATM-lər</span>
+                        </a>
+                        <a href="#" class="flex flex-col items-center group">
+                            <div class="bg-white p-4 rounded-3xl shadow-sm">
+                                <img class="w-16 h-16 object-contain" src="https://cdn.abb-bank.az/quick_action_f917461d10.png" alt="filial">
+                            </div>
+                            <span class="mt-3 font-semibold text-sm">İnvestisiya</span>
+                        </a>
                     </div>
                 </div>
             </div>
@@ -221,7 +243,7 @@
                         <form>
                             <input class="border-2 px-2 py-2 md:w-70 rounded-xl border-gray-400" type="tel"
                                 placeholder="Mobil nömrə">
-                            <input class="border-2 mt-2 px-2 py-2 mdЖw-70 rounded-xl border-gray-400" type="text"
+                            <input class="border-2 mt-2 px-2 py-2 md:w-70 rounded-xl border-gray-400" type="text"
                                 placeholder="FİN kod">
                         </form>
                         <div class="flex mt-4 gap-2">
