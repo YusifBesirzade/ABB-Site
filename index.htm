@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABB</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="src/output.css">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+</head>
+
+<body>
+    <header class="h-15">
+        <div class="mobile md:hidden">
+            <div class="header-menu flex items-center justify-between gap-3 bg-white">
+                <nav class="flex items-center justify-between w-full py-3">
+                    <div class="header-logo">
+                        <img src="img/ABB-Logo.png" class="w-24" alt="ABB Logo">
+                    </div>
+
+                    <div
+                        class="xidmet-icon flex items-center justify-between gap-4 cursor-pointer text-xl text-[#606060]">
+                        <span>AZ</span>
+                        <span>|</span>
+                        <span>
+                            <i class="fa-solid fa-phone" style="color: #b7b8b8;"></i>
+                        </span>
+                        <span>937</span>
+                        <span>|</span>
+                        <i class="fa-solid fa-bars"></i>
+                    </div>
+                </nav>
+            </div>
+        </div>
+
+
+        <div class="desktop hidden md:block">
+            <div class="header-menu flex items-start justify-between bg-white">
+                <nav class="flex items-center w-full">
+                    <div class="header-logo flex items-end shrink-0">
+                        <img src="img/ABB-Logo.png" class="w-25" alt="ABB Logo">
+                    </div>
+
+                    <div class="menu flex-1 flex justify-center">
+                        <ul class="flex justify-start gap-3 hover:">
+                            <li><a href="#">Fərdi</a></li>
+                            <li><a href="#">Biznes</a></li>
+                            <li><a href="#">Haqqımızda</a></li>
+                            <li><a href="#">İnvestorlarla əlaqə</a></li>
+                        </ul>
+                    </div>
+
+
+                    <div class="xidmet-sebekesi flex items-center shrink-0 gap-4 cursor-pointer  text-[#606060]">
+                        <a href="#">
+                            <i class="fa-solid fa-magnifying-glass" style="color: #b7b8b8;"></i>
+                        </a>
+                        <span>|</span>
+                        <span>AZ</span>
+                        <span>|</span>
+                        <a href="#">
+                            <i class="fa-solid fa-phone" style="color: #b7b8b8;"></i>
+                            937
+                        </a>
+                        <div class="btn bg-[#2a6eed] text-white p-2.5 rounded-xl flex gap-2">
+                            <a href="#"><i class="fa-solid fa-location-dot" style="color: #ffffff;"></i></a>
+                            <span>Xidmət Şəbəkəsi</span>
+                        </div>
+
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="bg-[#f0f0f0]">
+           <div class="container">
+                <div class="slider-container grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="card-slide col-span-2 bg-[#1b63ed] p-10 flex flex-col md:flex-row items-center justify-between text-white">
+                        <div class="text-white p-6">
+                            <p>Nağd kredit</p>
+                            <p class="font-bold">Nağd kreditə 6%-dək endirim!</p>
+                            <p>50 000 AZN-dək nağd krediti filiala gəlmədən, olduğunuz yerdən əldə edin!</p>
+                            <a href="#" class="text-black inline-block bg-white px-6 py-4 rounded-2xl">İndi Sifariş edin</a>
+                        </div>
+                        <div>
+                            <img class="w-80 h-80 object-contain"
+                                src="https://cdn.abb-bank.az/komissiyasiz_m_daxil_f69d5973e9.png" alt="kredit">
+                        </div>
+                    </div>
+
+                    <div class="card p-2 overflow-hidden w-full max-w-sm">
+                        <h3 class="font-bold text-xl">DigiDeposit</h3>
+                        <a href="#"><i class="fa-solid fa-up-right-from-square float-right"></i></a>
+                        <span>ABB mobile tətbiqindən əmanət hesabınızı onlayn açın</span>
+                        <img class="w-35 h-35 object-cover float-right" src="img/deposit.png" alt="digi deposit">
+                    </div>
+                </div>
+                <div class="abb-slide min-w-[80%] overflow-x-auto mt-2 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="card p-2 w-full max-w-sm">
+                        <h3 class="font-bold text-xl">ABB Biz</h3>
+                        <a href="#"><i class="fa-solid fa-up-right-from-square float-right"></i></a>
+                        <span>Kiçik bizneslər üçün xidmətlər. Mobil tətbiqi yükləyin</span>
+                        <img class="w-40 h-40 object-cover float-right" src="img/abb biz.png" alt="abb biz">
+                    </div>
+                    <div class="card p-2 w-full max-w-sm">
+                        <h3 class="font-bold text-xl">Nağd Kredit</h3>
+                        <a href="#"><i class="fa-solid fa-up-right-from-square float-right"></i></a>
+                        <span>Təcili pul ehtiyacınız üçün sərfəli kredit müraciəti edin</span>
+                        <img class="w-40 h-40 object-cover float-right" src="img/nag kredit.png" alt="nagd kredit">
+                    </div>
+                    <div class="card p-2 w-full max-w-sm">
+                        <h3 class="font-bold text-xl">ABB Mobile</h3>
+                        <a href="#"><i class="fa-solid fa-up-right-from-square float-right"></i></a>
+                        <span>Bank əməliyyatlarını sadə və sürətli şəkildə tamamlayın</span>
+                        <img class="w-40 h-40 object-cover float-right" src="img/abb mobile slide.png" alt="abb mobile">
+                    </div>
+                </div>
+
+                <div class="abb-kecid">
+                    <h6 class="text-center text-xl text-[#818282]">Sürətli keçidlər</h6>
+                    <div class="kecid flex flex-wrap flex-row items-center justify-center gap-20">
+                        <div class="card-kecid">
+                            <a href="#">
+                                <img class="w-26 h-30 object-cover"
+                                    src="https://cdn.abb-bank.az/quick_action_de1924bd9a.png" alt="ipoteka">
+                                <h6>İpoteka krediti</h6>
+                            </a>
+                        </div>
+                        <div class="card-kecid">
+                            <a href="#">
+                                <img class="w-30 h-30 object-cover"
+                                    src="https://cdn.abb-bank.az/quick_action_cb64fc51ac.png" alt="ipoteka">
+                                <h6>Debet kartlar</h6>
+                            </a>
+                        </div>
+                        <div class="card-kecid">
+                            <a href="#">
+                                <img class="w-30 h-30 object-cover"
+                                    src="https://cdn.abb-bank.az/quick_action_4d2f54dca3.png" alt="ipoteka">
+                                <h6>Kredit kartları</h6>
+                            </a>
+                        </div>
+                        <div class="card-kecid">
+                            <a href="#">
+                                <img class="w-30 h-30 object-cover" src="https://cdn.abb-bank.az/D_app_5_0eca73b01a.png"
+                                    alt="ipoteka">
+                                <h6>Keşbek</h6>
+                            </a>
+                        </div>
+                        <div class="card-kecid">
+                            <a href="#">
+                                <img class="w-30 h-30 object-cover" src="https://cdn.abb-bank.az/63_1_a8fb2ffbb8.png"
+                                    alt="ipoteka">
+                                <h6>Filiallar və ATM-lər</h6>
+                            </a>
+                        </div>
+                        <div class="card-kecid">
+                            <a href="#">
+                                <img class="w-30 h-30 object-cover"
+                                    src="https://cdn.abb-bank.az/quick_action_f917461d10.png" alt="ipoteka">
+                                <h6>İnvestisiya</h6>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="bg-white rounded-4xl md:flex p-10">
+            <div class="digi-container">
+                <div class="container mx-auto flex flex-col md:flex-row items-center justify-between gap-10">
+                    <div class="digi w-full md:w-1/2 flex flex-col">
+                        <div class="flex items-center gap-4">
+                            <img class="w-16 h-16 object-contain" src="https://cdn.abb-bank.az/master_8ec815b00f.png"
+                                alt="tam digi kart">
+                            <h2 class="font-bold text-2xl md:text-4xl">Tam DigiCard</h2>
+                        </div>
+                        <h3 class="font-bold text-2xl md:text-4xl">Tam rəqəmsal, <br> Tam real!</h3>
+
+                        <div class="flex items-end flex-wrap gap-5 md:gap-8 mt-4">
+                            <div>
+                                <p class="font-bold md:text-xl">Pulsuz</p>
+                                <p>Qiymət</p>
+                            </div>
+                            <div>
+                                <p class="font-bold md:text-xl">10%-ə qədər</p>
+                                <a href="#" class="text-blue-600">Faydalı keşbek</a>
+                            </div>
+                            <div>
+                                <p class="font-bold md:text-xl">*İllik 6% gəlir</p>
+                                <p>Faiz dərəcəsi</p>
+                            </div>
+
+                            <div class="mt-2 md:mt-8">
+                                <a href="#" class="bg-[#134fc2] text-white px-10 py-4 rounded-xl inline-block">Sifariş
+                                    edin</a>
+                            </div>
+
+                            <p class="">*ABB mobile-da qeydiyyatdan keçmiş və kartını əlavə etmiş müştərilərə aiddir</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="digi-img w-full md:w-1/2">
+                        <img class="w-full h-120 object-contain" src="img/digi img.png" alt="img">
+                    </div>
+                </div>
+
+                <div class="container flex flex-wrap mx-auto flex gap-10">
+                    <div>
+                        <h3 class="font-bold text-center text-xl md:text-2xl">Kredit limitinizi</h3>
+                        <h3 class="text-center text-xl md:text-2xl text-[#5688e5]">öyrənin</h3>
+                        <p class="text-[#484a5a]">50 000 AZN-dək krediti tam onlayn əldə edin!</p>
+                    </div>
+                    <div class="px-5">
+                        <form>
+                            <input class="border-2 px-2 py-2 md:w-70 rounded-xl border-gray-400" type="tel"
+                                placeholder="Mobil nömrə">
+                            <input class="border-2 mt-2 px-2 py-2 mdЖw-70 rounded-xl border-gray-400" type="text"
+                                placeholder="FİN kod">
+                        </form>
+                        <div class="flex mt-4 gap-2">
+                            <input class="text-3xl" type="checkbox" required>
+                            <div class="md:flex flex-wrap md:flex md:gap-10">
+                                <label for="">
+                                    “Davam et” düyməsinə klikləməklə
+                                    <a href="#" class="text-blue-600">Azərbaycan Kredit Bürosu</a> və
+                                    <a href="#" class="text-blue-600">ASAN Finans</a> vasitəsilə
+                                    <p>məlumatlarımın ABB-yə təqdim edilməsinə razılıq verirəm.</p>
+                                </label>
+                                <button
+                                    class="w-full md:w-48 font-bold border-2 bg-gray-200 text-gray-500 rounded-xl md:px-2 py-3"
+                                    type="submit">Davam
+                                    et</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+        <section class="bg-[#292d34] rounded-t-4xl">
+            <div class="container flex flex-wrap md:flex items-center justify-center gap-40">
+                <div class="flex flex-col gap-6">
+                    <div class="text-white">
+                        <h2 class="text-3xl md:text-8xl">Gələcəyinizi</h2>
+                        <h2 class="text-[#74c4ff] text-3xl md:text-8xl">ABB</h2>
+                        <h2 class="text-3xl md:text-8xl">ilə qurun!</h2>
+                        <p>Maraqlı fürsətləri araşdırın, karyeranızı inkişaf etdirin</p>
+                        <p>və təsir göstərin. Bu gün ABB Karyera Platformasında</p>
+                        <p>yenilikçi komandamıza qoşulun!</p>
+                    </div>
+                    <div>
+                        <a href="#" class="text-black bg-white rounded-2xl px-5 py-3 text-xl">Bizə Qatılın <i
+                                class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+
+                </div>
+
+                <div>
+                    <img class="w-140 h-auto object-contain"
+                        src="https://cdn.abb-bank.az/sayt_elvar_Artboard_1_copy_2_1_75deb8d2e3.png" alt="ABB Life">
+                </div>
+            </div>
+        </section>
+        <section class="bg-white rounded-t-6xl">
+            <div class="container mx-auto py-10 px-4">
+                <div class="flex justify-between items-center mb-6">
+                    <p class="font-bold text-4xl">Kampaniyalar</p>
+                    <div class="flex gap-2">
+                        <button>
+                            <i class="fa-solid fa-arrow-left cursor-pointer text-2xl"></i>
+                        </button>
+                        <button>
+                            <i class="fa-solid fa-arrow-right cursor-pointer text-2xl"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card-container grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <div class="card-kampaniya w-full h-80 overflow-hidden flex flex-col p-6">
+                        <h3 class="font-bold">ABB-AZAL Miles ilə 2 qat mil kampaniyası</h3>
+                        <p>Tam 5 gün ödənişlərdən 2 qat mil qazanacaqsınız!</p>
+                        <img class="w-80 h-80 object-contain" src="https://cdn.abb-bank.az/2xmill_D_1_9dd3db9348.png"
+                            alt="abb azal miles">
+                    </div>
+                    <div class="card-kampaniya w-full h-80 overflow-hidden flex flex-col p-6">
+                        <h3 class="font-bold">"Taksit sayı qədər keşbek" kampaniyası</h3>
+                        <p>Taksit sayı qədər keşbek qazan!</p>
+                        <img class="w-150 h-full object-contain"
+                            src="https://cdn.abb-bank.az/cash_Back_2_0797ebfbe3.png" alt="abb tasksit">
+                    </div>
+                    <div class="card-kampaniya w-full h-80 overflow-hidden flex flex-col p-6">
+                        <h3 class="font-bold">Yeni il kampaniyası: nağd kreditə 6%-dək endirim!</h3>
+                        <p>İllik faiz dərəcəsində toplam 6%-dək güzəşt!</p>
+                        <img class="w-80 h-80 object-contain"
+                            src="https://cdn.abb-bank.az/689316b85302e0ffde2e9d46ffb48279f7d446ca_63a07d9b03_32e36f85f7.png"
+                            alt="yeni il kampaniyasi">
+                    </div>
+                    <div class="card-kampaniya w-full h-80 overflow-hidden flex flex-col p-6">
+                        <h3 class="font-bold">ABB ilə güzəştli şərtlərlə ipoteka!</h3>
+                        <p>İlkin ödənişi 15%-dən başlayan güzəştli şərtlərlə ev sahibi olun!</p>
+                        <img class="w-80 h-80 object-contain"
+                            src="https://cdn.abb-bank.az/ev_ipoteka_icon_83fe00ebe6.png" alt="abb guzestli sertler">
+                    </div>
+                </div>
+            </div>
+
+        </section>
+        <section class="bg-white">
+            <div class="container flex items-center justify-center mt-10">
+                <div class="inline-block">
+                    <div>
+                        <h3 class="text-center font-bold text-xl md:text-3xl">İndi hesablayın</h3>
+                        <div class="flex justify-center gap-3 mt-2">
+                            <a href="#"
+                                class="text-white bg-black hover:active:bg-black px-2 md:px-3 py-1 rounded-xl">Kredit</a>
+                            <a href="#"
+                                class="text-gray-400 hover:bg-black hover:text-white px-2 md:px-3 py-1 hover:px-3 hover:rounded-xl">Depozit</a>
+                            <a href="#"
+                                class="text-gray-400 hover:bg-black hover:text-white px-2 md:px-3 py-1 hover:px-3 hover:rounded-xl">Avtomobil
+                                Krediti</a>
+                            <a href="#"
+                                class="text-gray-400 hover:bg-black hover:text-white px-2 md:px-3 py-1 hover:px-3 hover:rounded-xl">İpoteka</a>
+                        </div>
+                    </div>
+                    <div class="block md:flex gap-15 mt-8">
+                        <div class="box w-80 md:w-150 ">
+                            <div class="flex gap-3 justify-between">
+                                <span>Məbləğ</span>
+                                <p class="font-bold">10000 ₼</p>
+                            </div>
+                            <input type="range" min="300" max="50000" value="10000"
+                                class="w-full h-2 bg-gray-200 rounded-lg cursor-pointer">
+                            <div class="flex justify-between text-gray-400">
+                                <span>300 ₼</span>
+                                <span>50000 ₼</span>
+                            </div>
+
+                            <div class="flex justify-between">
+                                <span>Müddət</span>
+                                <p>12 ay</p>
+                            </div>
+                            <input type="range" min="3" max="59" value="12"
+                                class="w-full h-2  bg-gray-200 rounded-lg cursor-pointer">
+                            <div class="flex justify-between text-gray-400">
+                                <span>3 ay</span>
+                                <span>59 ay</span>
+                            </div>
+
+                            <div class="flex justify-between">
+                                <span>Faiz dərəcəsi</span>
+                                <p>12 %</p>
+                            </div>
+                            <input type="range" min="10.9" max="37.7"
+                                class="w-full h-2  bg-gray-200 rounded-lg cursor-pointer">
+                            <div class="flex justify-between text-gray-400">
+                                <span>10.9 %</span>
+                                <span>37.7 %</span>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="card3 w-85 h-52 bg-blue-600 text-center rounded-2xl">
+                                <div class="p-8">
+                                    <h5 class="text-white text-2xl">Aylıq kredit ödənişi</h5>
+                                    <p class="font-bold text-white text-2xl">888.49 ₼</p>
+                                    <button type="submit"
+                                        class="bg-white text-black rounded-xl px-19 py-4 cursor-pointer mt-6">Davam
+                                        et</button>
+                                </div>
+                            </div>
+                            <p class="text-center">İlkin hesablama</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="bg-white mt-2">
+            <div class="container md:flex items-center justify-center gap-6 mt-5">
+                <div class="mezenne bg-black">
+                    <div class="flex gap-16 p-5">
+                        <div>
+                            <span class="font-bold text-white md:text-2xl">Valyuta məzənnələri</span>
+                            <p class="text-gray-400">Son yenilənmə: 30.12.2025</p>
+                        </div>
+                        <a href="#" class="text-white hidden md:block text-xl">Bütün valyuta məzənnələri <i
+                                class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                    <hr class="text-gray-400">
+                    <div class="flex justify-center gap-15 p-4">
+                        <div class="text-white">
+                            <p>Valyuta</p>
+                            <p class="text-2xl">USD</p>
+                            <p class="text-2xl">EUR</p>
+                            <p class="text-2xl">100 RUB</p>
+                        </div>
+                        <div class="text-white">
+                            <p>Alış</p>
+                            <p class="text-2xl">1.6970</p>
+                            <p class="text-2xl">1.9622</p>
+                            <p class="text-2xl">1.8400</p>
+                        </div>
+                        <div class="text-white">
+                            <p>Satış</p>
+                            <p class="text-2xl">1.7020</p>
+                            <p class="text-2xl">2.0322</p>
+                            <p class="text-2xl">2.5000</p>
+                        </div>
+                    </div>
+                    <a href="#" class="text-white md:hidden">Bütün valyuta məzənnələri <i
+                            class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <div class="bg-gray-100 rounded-2xl w-full max-w-sm h-full px-15 py-10">
+                    <h2 class="text-3xl ">Valyuta kovertoru</h2>
+                    <div class="mt-4">
+                        <input type="number" placeholder="0" class="flex-1 outline-none text-lg">
+                        <select class="outline-none bg-transparent">
+                            <option value="AZ">AZN</option>
+                            <option value="US">USD</option>
+                            <option value="EU">EUR</option>
+                            <option value="RU">RUB</option>
+                        </select>
+                    </div>
+
+                    <div class="flex justify-center">
+                        <div
+                            class="w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center cursor-pointer">
+                            ⇅
+                        </div>
+                    </div>
+
+                    <div>
+                        <input type="number" placeholder="0" class="flex-1 outline-none text-lg">
+                        <select class="outline-none bg-transparent">
+                            <option value="AZ">AZN</option>
+                            <option value="US">USD</option>
+                            <option value="EU">EUR</option>
+                            <option value="RU">RUB</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="max-w-7xl mx-auto px-4 py-12">
+            <h1 class="text-gray-900 text-3xl lg:text-5xl font-medium text-center mb-8 lg:mb-12">Xidmətlərimiz</h1>
+
+            <div class="grid grid-cols-2 lg:grid-cols-12 gap-4 ">
+                <div
+                    class="col-span-2 lg:col-span-4 group flex flex-col p-5 min-h-[160px] gap-2 bg-[#f5f5f6] hover:bg-[#1b63ed] rounded-xl transition">
+                    <div>
+                        <i
+                            class="fa-solid fa-location-dot  text-[#1b63ed] text-3xl group-hover:text-white transition"></i>
+                    </div>
+
+                    <div class="flex justify-between items-end mt-auto">
+                        <p class="text-xl leading-7 font-medium  text-black group-hover:text-white transition">
+                            ATM-lər və Filiallar
+                        </p>
+                        <div class="bg-white rounded-full p-2 text-[#0a0b0d]  group-hover:bg-white transition">
+                            <a href="#"><i class="fa-solid fa-up-right-from-square float-right"></i></a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div
+                    class="col-span-1 lg:col-span-4 group flex flex-col p-5 min-h-[160px] bg-[#f5f5f6] hover:bg-[#1b63ed] rounded-xl transition">
+                    <div>
+                        <i
+                            class="fa-solid fa-calendar-check text-3xl text-[#1b63ed] group-hover:text-white transition"></i>
+                    </div>
+                    <div class="flex justify-between items-end mt-auto">
+                        <p class="text-xl leading-7 font-medium text-black group-hover:text-white transition">Onlayn
+                            növbə</p>
+                        <div class="bg-white rounded-full p-2 text-[#0a0b0d]  transition">
+                           <a href="#"><i class="fa-solid fa-up-right-from-square float-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="col-span-1 lg:col-span-4 group flex flex-col p-5 min-h-[160px] bg-[#f5f5f6] hover:bg-[#1b63ed] rounded-xl transition">
+                    <div>
+                        <i class="fa-solid fa-headset text-3xl text-[#1b63ed] group-hover:text-white transition"></i>
+                    </div>
+                    <div class="flex justify-between items-end mt-auto">
+                        <p class="text-xl leading-7 font-medium text-black group-hover:text-white transition">Məlumar
+                            mərkəzi 24/7 </p>
+                        <div class="bg-white rounded-full p-2 text-[#0a0b0d]  transition">
+                           <a href="#"><i class="fa-solid fa-up-right-from-square float-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="col-span-1 lg:col-span-3 group flex flex-col p-5 min-h-[160px] bg-[#f5f5f6] hover:bg-[#1b63ed] rounded-xl transition">
+                    <div>
+                        <i
+                            class="fa-solid fa-file-invoice text-3xl text-[#1b63ed] group-hover:text-white transition"></i>
+                    </div>
+                    <div class="flex justify-between items-end mt-auto">
+                        <p class="text-xl leading-7 font-medium text-black group-hover:text-white transition">Hesabdan
+                            çıxarış sifariş et</p>
+                        <div class="bg-white rounded-full p-2 text-[#0a0b0d]  transition">
+                            <a href="#"><i class="fa-solid fa-up-right-from-square float-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="col-span-1 lg:col-span-3 group flex flex-col p-5 min-h-[160px] bg-[#f5f5f6] hover:bg-[#1b63ed] rounded-xl transition">
+                    <div>
+                        <i class="fa-solid fa-coins text-3xl text-[#1b63ed] group-hover:text-white transition"></i>
+                    </div>
+                    <div class="flex justify-between items-end mt-auto">
+                        <p class="text-xl leading-7 font-medium text-black group-hover:text-white transition">Kredit
+                            ödənişi</p>
+                        <div class="bg-white rounded-full p-2 text-[#0a0b0d]  transition">
+                           <a href="#"><i class="fa-solid fa-up-right-from-square float-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="col-span-1 lg:col-span-3 group flex flex-col p-5 min-h-[160px] bg-[#f5f5f6] hover:bg-[#1b63ed] rounded-xl transition">
+                    <div>
+                        <i
+                            class="fa-solid fa-hand-holding text-3xl text-[#1b63ed] group-hover:text-white transition"></i>
+                    </div>
+                    <div class="flex justify-between items-end mt-auto">
+                        <p class="text-xl leading-7 font-medium text-black group-hover:text-white transition">İanə et
+                        </p>
+                        <div class="bg-white rounded-full p-2 text-[#0a0b0d]  transition">
+                           <a href="#"><i class="fa-solid fa-up-right-from-square float-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="col-span-1 lg:col-span-3 group flex flex-col p-5 min-h-[160px] bg-[#f5f5f6] hover:bg-[#1b63ed] rounded-xl transition">
+                    <div>
+                        <i class="fa-solid fa-grip text-3xl text-[#1b63ed] group-hover:text-white transition"></i>
+                    </div>
+                    <div class="flex justify-between items-end mt-auto">
+                        <p class="text-xl leading-7 font-medium text-black group-hover:text-white transition">Bütün
+                            xidmətlər</p>
+                        <div class="bg-white rounded-full p-2 text-[#0a0b0d] transition">
+                           <a href="#"><i class="fa-solid fa-up-right-from-square float-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            </div>
+        </section>
+        <section class="bg-[#2783ed] rounded-4xl">
+            <div class="container md:flex justify-center gap-5">
+                <div class="text-white p-10 mt-8">
+                    <div class="flex gap-3 justify-center text-2xl md:hidden">
+                        <i class="fa-brands fa-apple"></i>
+                        <i class="fa-brands fa-google-play"></i>
+                    </div>
+                    <h5 class="font-bold text-center text-3xl md:text-4xl">ABB mobile</h5>
+                    <span>4.9 reytinqə malik innovativ və təhlükəsiz bank mobil tətbiqi!</span>
+                    <div class="hidden md:flex gap-6 mt-6">
+                        <img class="w-40 h-40 rounded-xl bg-white"
+                            src="https://cdn.abb-bank.az/onelinkto_xt3wze_1_36a2263bb2.png" alt="barcode">
+                        <div class="text-white">
+                            <span class="text-gray-200">ABB mobile yükləmək üçün QR kodu skan edin.</span>
+                            <div class="flex gap-2 text-2xl">
+                                <a href="#"><i class="fa-brands fa-apple"></i></a>
+                                <a href="#"><i class="fa-brands fa-google-play"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <img class="object-contain w-120 h-120"
+                        src="https://cdn.abb-bank.az/Banner_ABB_Mobile_AZ_f87088c4b1.png" alt="abb mobile">
+                </div>
+            </div>
+        </section>
+        <section class="bg-[#f0f0f0]">
+            <div class=" mx-auto ">
+                <div class="bg-[#f0f0f0] rounded-tl-[82px] rounded-tr-[82px] p-8 lg:p-12">
+
+                    <div class="flex items-center justify-between mb-12">
+                        <p class="text-black font-medium tracking-wide text-5xl leading-14">Ən aktual xəbərlər</p>
+                        <a href=""
+                            class="inline-flex items-center justify-center text-base font-medium leading-5 text-[#1b63ed] hover:text-[#134fc2] transition">
+                            Bütün xəbərlər
+                            <i class="ml-1 fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                        <div class="flex flex-col gap-4">
+                            <a href="">
+                                <img src="https://cdn.abb-bank.az/POST_30_c3f77d2790.png"
+                                    class="rounded-2xl object-cover w-full lg:h-[223px]" alt="">
+                            </a>
+                            <div class="flex flex-col gap-3">
+                                <a href="" class="text-[#0a0b0d] font-medium text-xl leading-7 hover:underline">ABB-dən
+                                    daha 3 hesabat!</a>
+                                <p class="text-[#7a7d82] text-base font-normal leading-5">30.12.2025</p>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-col gap-4">
+                            <a href="">
+                                <img src="https://cdn.abb-bank.az/Reliz_sert_66c98e5e5e.png"
+                                    class="rounded-2xl object-cover w-full lg:h-[223px]" alt="">
+                            </a>
+                            <div class="flex flex-col gap-3">
+                                <a href="" class="text-[#0a0b0d] font-medium text-xl leading-7 hover:underline">ABB
+                                    növbəti dəfə yüksək təhlükəsizlik sertifikatı aldı!</a>
+                                <p class="text-[#7a7d82] text-base font-normal leading-5">19.12.2025</p>
+                            </div>
+                        </div>
+
+                        <div class="hidden md:flex flex-col gap-7">
+                            <div class="flex flex-col border-b pb-7">
+                                <p class="text-[#0a0b0d] text-xl leading-7 font-medium mb-2 hover:underline">Rəşid
+                                    Behbudovun itmiş rəsmi ABB-nin dəstəyi ilə yenidən yaradıldı!</p>
+                                <p class="text-[#7a7d82] text-base leading-5 font-normal">18.12.2025</p>
+                            </div>
+                            <div class="flex flex-col border-b pb-7">
+                                <p class="text-[#0a0b0d] text-xl leading-7 font-medium mb-2 hover:underline">ABB-də nağd
+                                    kreditə 6%-dək endirim!</p>
+                                <p class="text-[#7a7d82] text-base leading-5 font-normal">18.12.2025</p>
+                            </div>
+                            <div class="flex flex-col">
+                                <p class="text-[#0a0b0d] text-xl leading-7 font-medium mb-2 hover:underline">
+                                    "ABB-Qarabağ" kobrend kartı buraxılır!</p>
+                                <p class="text-[#7a7d82] text-base leading-5 font-normal">15.12.2025</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container mt-8">
+                <h5 class="text-4xl text-center font-bold">Maliyyə məsələlərinizə qayğı göstəririk</h5>
+                <div class="block md:flex justify-center gap-4 mt-8">
+                    <div class="card-maliyye w-full px-15 py-10">
+                        <h6 class="font-bold text-xl">Pulun effektiv idarə edilməsi</h6>
+                        <p>Gələcəyinizi etibarlı təhlükəsizlik həllərimizlə qoruyun.</p>
+                        <p></p>
+                        <a href="#" class="bg-blue-600 text-white px-4 py-2 rounded-xl">Daha çox</a>
+                        <img class="w-80 h-50 object-contain" src="https://cdn.abb-bank.az/service_82020ab072.png"
+                            alt="maliyye 1">
+                    </div>
+                    <div class="card-maliyye w-full px-15 py-10">
+                        <h6 class="font-bold text-xl">Gələcək üçün planlar</h6>
+                        <p>Gələcək planlarınız və ehtiyaclarınız üçün sizə</p>
+                        <p>uyğun maliyyə dəstəyi alın.</p>
+                        <a href="#" class="bg-blue-600 text-white px-4 py-2 rounded-xl">Daha çox</a>
+                        <img class="w-80 h-50 object-contain" src="https://cdn.abb-bank.az/service_658cbbc816.png"
+                            alt="maliyye 2">
+                    </div>
+                    <div class="card-maliyye w-full px-15 py-10">
+                        <h6 class="font-bold text-xl">Maliyyə təhlükəsizliyi</h6>
+                        <p>Pulunuzu dələduzlardan qorumaq üçün bu</p>
+                        <p>tövsiyələrə əməl edin.</p>
+                        <a href="#" class="bg-blue-600 text-white px-4 py-2 rounded-xl">Daha çox</a>
+                        <img class="w-80 h-50 object-contain"
+                            src="https://cdn.abb-bank.az/service_f4855cf540_2_fd8767cbde.png" alt="maliyye 3">
+                    </div>
+                </div>
+        </section>
+        <section class="bg-white h-30">
+            <div class="block md:flex justify-center md:justify-between gap-10 mt-15">
+                <div>
+                    <span class="text-black font-bold text-2xl">Səhifəni</span>
+                    <span class="text-[#6497ea] text-2xl">dəyərləndirin</span>
+                    <p class="text-gray-500">Fikirlərinizi bizimlə bölüşün. Rəyləriniz dəyərlidir!</p>
+                </div>
+                <div class="bg-gray-100 rounded-2xl md:px-6 py-4 inline-flex gap-3">
+                    <i class="fa-solid fa-star text-2xl hover:text-blue-600 cursor-pointer"></i>
+                    <i class="fa-solid fa-star text-2xl hover:text-blue-600 cursor-pointer"></i>
+                    <i class="fa-solid fa-star text-2xl hover:text-blue-600 cursor-pointer"></i>
+                    <i class="fa-solid fa-star text-2xl hover:text-blue-600 cursor-pointer"></i>
+                    <i class="fa-solid fa-star text-2xl hover:text-blue-600 cursor-pointer"></i>
+                </div>
+            </div>
+        </section>
+
+
+
+    </main>
+    <footer class="bg-[#2b2f36] mt-3">
+        <div class="md:flex">
+            <div class="md:px-30">
+                <img class="w-30 h-30 object-contain" src="img/abb footer logo.png" alt="footer logo">
+                <div class="md:flex gap-6">
+                    <div class="text-white">
+                        <a href="#">Tel: +994 12 493 00 91</a> <br>
+                        <a href="#">Faks: +994 12 493 00 91</a>
+                    </div>
+
+                    <div class="text-white">
+                        <a href="#" class="text-gray-200">E-poçt: info@abb-bank.az</a> <br>
+                        <a href="#" class="text-white">Ünvan: 67, Nizami küç.,AZ1005 Bakı, Azərbaycan</a>
+                    </div>
+                </div>
+            </div>
+            <div class="md:flex gap-6">
+                <div>
+                    <div class="card-footer flex gap-2 text-white mt-8">
+                        <div class="p-5">
+                            ABB mobile yüklə
+                            <div class="flex gap-3">
+                                <a href="#" class="text-2xl"><i class="fa-brands fa-apple"></i></a>
+                                <a href="#" class="text-2xl"><i class="fa-brands fa-google-play"></i></a>
+                            </div>
+
+                            <div class="mt-28">
+                                <a href="#" class="text-black bg-white px-4 py-2 rounded-xl"><i
+                                        class="fa-solid fa-qrcode"></i> Tətbiqi yüklə</a>
+                            </div>
+                        </div>
+                        <div>
+                            <img src="https://cdn.abb-bank.az/image_506_edd0057a05.png" alt="abb tetbiq">
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-8">
+                    <div class="card-footer w-93 md:w-70 h-58 p-5">
+                        <div>
+                            <p class="text-white">ABB Karyera</p>
+                            <p class="text-gray-200">Uğur hekayənizi ABB ilə yazın</p>
+                        </div>
+                        <div class="mt-28">
+                            <a href="#" class="text-white bg-blue-600 px-4 py-2 rounded-xl">Karyera Portalı <i
+                                    class="fa-solid fa-angle-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <hr class="text-gray-200">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 md:gap-45 mt-5">
+
+            <div>
+                <h3 class="font-bold mb-4 uppercase text-sm text-white">Fərdi</h3>
+                <ul class="space-y-2 text-gray-400 text-sm">
+                    <li class="hover:text-white cursor-pointer transition">Bütün kreditlər</li>
+                    <li class="hover:text-white cursor-pointer transition">Kartlar</li>
+                    <li class="hover:text-white cursor-pointer transition">Əmanətlər</li>
+                    <li class="hover:text-white cursor-pointer transition">Hesablar</li>
+                    <li class="hover:text-white cursor-pointer transition">İpoteka</li>
+                    <li class="hover:text-white cursor-pointer transition">Keşbek</li>
+                    <li class="hover:text-white cursor-pointer transition">Kampaniyalar</li>
+                    <li class="hover:text-white cursor-pointer transition">Bütün əməliyyatlar</li>
+                    <li class="hover:text-white cursor-pointer transition">Onlayn xidmətlər</li>
+                    <li class="hover:text-white cursor-pointer transition">ABB Prime</li>
+                    <li class="hover:text-white cursor-pointer transition">Tariflər, Sənədlər və Resurslar</li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="font-bold mb-4 uppercase text-sm text-white">Biznes</h3>
+                <ul class="space-y-2 text-gray-400 text-sm">
+                    <li class="hover:text-white cursor-pointer transition">Korporativ</li>
+                    <li class="hover:text-white cursor-pointer transition">Kiçik və orta biznes</li>
+                    <li class="hover:text-white cursor-pointer transition">Mikro fərdi sahibkar</li>
+                    <li class="hover:text-white cursor-pointer transition">İnternet Bankçılıq</li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="font-bold mb-4 uppercase text-sm text-white">Haqqımızda</h3>
+                <ul class="space-y-2 text-gray-400 text-sm">
+                    <li class="hover:text-white cursor-pointer transition">Bank haqqında</li>
+                    <li class="hover:text-white cursor-pointer transition">Rəhbərlik</li>
+                    <li class="hover:text-white cursor-pointer transition">İdarəetmə və Komitələr</li>
+                    <li class="hover:text-white cursor-pointer transition">Tariflər, Sənədlər və Resurslar</li>
+                    <li class="hover:text-white cursor-pointer transition">Siyasətlərimiz</li>
+                    <li class="hover:text-white cursor-pointer transition">Korporativ təqdimat</li>
+                    <li class="hover:text-white cursor-pointer transition">Araşdırma</li>
+                    <li class="hover:text-white cursor-pointer transition">Hesabatlar</li>
+                    <li class="hover:text-white cursor-pointer transition">Təklif və İradlar</li>
+                    <li class="hover:text-white cursor-pointer transition">İnvestisiya bankçılığı</li>
+                    <li class="hover:text-white cursor-pointer transition">Brend Mərkəzi</li>
+                    <li class="hover:text-white cursor-pointer transition">Satınalmalar</li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="font-bold mb-4 uppercase text-sm text-white">İnvestorlarla əlaqə</h3>
+            </div>
+
+        </div>
+
+        <hr class="text-gray-200">
+
+        <div class="md:flex justify-center ">
+            <div class="md:flex justify-between gap-3 mt-5">
+                <div class="md:flex gap-4 text-2xl text-white">
+                    <i class="fa-brands fa-x-twitter cursor-pointer"></i>
+                    <i class="fa-brands fa-youtube cursor-pointer"></i>
+                    <i class="fa-brands fa-instagram cursor-pointer"></i>
+                    <i class="fa-brands fa-facebook-f cursor-pointer"></i>
+                    <i class="fa-brands fa-linkedin-in cursor-pointer"></i>
+                </div>
+
+                <div>
+                    <p class="text-gray-200">© ABB 2025 - Bütün hüquqlar qorunur</p>
+                </div>
+
+                <div class="flex gap-4 text-2xl">
+                    <img class="w-15 h-15 object-contain"
+                        src="https://cdn.abb-bank.az/1743594398_logo_virtual_qarabag_09375b2313.webp" alt="qarabag">
+                    <img class="w-12 h-12 object-contain" src="https://cdn.abb-bank.az/infobank_1_88c9dffdcd.png"
+                        alt="info bank">
+                    <img class="w-12 h-12 object-contain"
+                        src="https://cdn.abb-bank.az/1743594420_yenilogo_9adce54369.webp" alt="yeni logo">
+                    <img class="w-12 h-12 object-contain" src="https://cdn.abb-bank.az/logo_msp_f389080057.webp"
+                        alt="logo msp">
+                    <img class="w-12 h-12 object-contain" src="https://cdn.abb-bank.az/logo_esg_798271f916.svg"
+                        alt="logo">
+                </div>
+            </div>
+        </div>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+    <script>
+        var swiper = new Swiper(".mySwiper", {
+            slidesPerView: 1,
+            spaceBetween: 20,
+            breakpoints: {
+                640: {
+                    slidesPerView: 1,
+                    spaceBetween: 20,
+                },
+                768: {
+                    slidesPerView: 1,
+                    spaceBetween: 20,
+                },
+                1024: {
+                    slidesPerView: 1,
+                    spaceBetween: 20,
+                },
+            },
+            pagination: {
+                el: ".swiper-pagination",
+                type: "progressbar",
+                clickable: true,
+            },
+            navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev",
+            },
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,106 @@
+section .card {
+    /* width: 800px;
+    height: 300px; */
+    border: 1px solid white;
+    background-color: white;
+    border-radius: 20px;
+}
+
+section .card-kampaniya {
+    background-color: rgb(247, 245, 245);
+    border-radius: 25px;
+}
+
+.mezenne {
+    border-radius: 15px;
+}
+
+.row .card-xidmet {
+    border: none;
+    background-color: rgb(247, 245, 245);
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.card-xidmet:hover {
+    background-color: #1b63ed;
+    color: white;
+}
+
+.card-xidmet:hover i {
+    color: white;
+}
+
+.card-maliyye {
+    border: none;
+    background-color: rgb(255, 255, 255);
+    border-radius: 25px;
+}
+
+.card-footer {
+    background-color: #393c41;
+    border-radius: 25px;
+}
+
+/* section .card-kecid img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+} */
+
+
+.swiper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.swiper-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.swiper-wrapper {
+    position: relative;
+}
+
+.slider-button {
+    width: 100% !important;
+    display: flex;
+    justify-content: end;
+    margin: 1px auto;
+    position: absolute;
+    top: 0;
+    left: 1px;
+}
+
+@media only screen and (min-width: 768px) {
+    .slider-button {
+        width: 100% !important;
+    }
+
+    .swiper-slide {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .swiper-slide {
+        position: initial;
+    }
+
+    .slider-container {
+        max-width: 1200px;
+        width: 100%;
+        margin: 0 auto;
+        padding: 0 250px;
+    }
+
+    .swiper-slide img {
+        width: 100%;
+        display: block;
+        height: auto;
+        object-fit: cover;
+    }
+}
